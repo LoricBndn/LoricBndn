@@ -46,11 +46,11 @@
 
 ## 📱 Featured Projects
 
-### 🏐 [Bouzonville Handball – Website & App](https://github.com/LoricBndn/bouzonville-handball-site)
-> **Stack:** Next.js, TailwindCSS, Prisma, Flutter  
+### 🏐 [Bouzonville Handball – Website](https://github.com/LoricBndn/bouzonville-handball-site)
+> **Stack:** Next.js, TailwindCSS, Prisma
 > 📅 Schedule • 🧑‍🤝‍🧑 Teams • 🛒 Shop • 💬 Admin area  
 > Focused on visual identity consistency and web performance.  
-> **Languages:** TypeScript, Dart, HTML, CSS, SQL
+> **Languages:** TypeScript, HTML, CSS, SQL
 
 ---
 
